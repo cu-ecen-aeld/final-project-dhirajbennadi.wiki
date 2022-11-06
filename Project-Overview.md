@@ -39,7 +39,7 @@ I plan to utilize the information on [Raspberry Pi Setup Guide](https://github.c
 
 [Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-kevintom98)
 
-[Source Code] -> Add Dhiraj's New Repo Link
+[Source Code](https://github.com/dhirajbennadi/aesd-final-project)
 
 [Project Resources](https://github.com/dhirajbennadi/ECEN5713-FinalProjectResources)
 

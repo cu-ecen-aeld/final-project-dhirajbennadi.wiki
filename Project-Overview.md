@@ -1,8 +1,7 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+## Motivation
+
+## Project Goals
 
 ## System Block Diagram
 
@@ -36,7 +35,9 @@ The following topics will be new content with respect to the course:
 I plan to utilize the information on [Raspberry Pi Setup Guide](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) from course repository for building the Yocto Image for Raspberry Pi
 
 # Source Code Organization
-
+[Yocto Repository](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi)
+[Buildroot Repository] -> Add Kevin's Final Project Repository Link
+[Source Code] -> Add Dhiraj's New Repo Link
 [Project Resources](https://github.com/dhirajbennadi/ECEN5713-FinalProjectResources)
 
 # Group Overview

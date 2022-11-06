@@ -1,6 +1,7 @@
 ## Project Schedule
-This is our project schedule for upcoming sprints.
-The icons represent the following:
+This is our project schedule for upcoming sprints.    
+
+### The icons represent the following:  
 
 ❌ Not started (Issue created but not started to solve)  
 

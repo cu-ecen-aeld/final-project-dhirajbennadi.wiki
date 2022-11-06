@@ -1,14 +1,14 @@
 ## Project Schedule
-
+This is our project schedule for upcoming sprints.
 The icons represent the following:
 
-❌ Not started  
+❌ Not started (Issue created but not started to solve)  
 
-✔️ Complete  
+✔️ Complete (Issue will be closed with conclusion)  
 
-➕ In Progress   
+➕ In Progress (Working on issue)  
 
-🔴 Blocked  
+🔴 Blocked (Facing blockage in implementation)  
 
 | Target milestone                                 |   Sprint    | Status  | Owner     | Issue Link  |
 | ------------------------------------------------ | ----------  |  ------ | ----------| ----------- |

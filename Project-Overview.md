@@ -35,7 +35,7 @@ The following topics will be new content with respect to the course:
 I plan to utilize the information on [Raspberry Pi Setup Guide](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) from course repository for building the Yocto Image for Raspberry Pi
 
 # Source Code Organization
-[Yocto Repository](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi)
+[Yocto Repository](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi)  
 [Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-kevintom98)
 
 [Buildroot Repository] -> Add Kevin's Final Project Repository Link

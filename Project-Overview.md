@@ -23,7 +23,8 @@ The project would reuse the knowledge and the code base from Assignment 5 for Bu
 The following topics will be new content with respect to the course:
 * Buildroot Build for Raspberry Pi
 * Yocto Build for Raspberry Pi
-* 
+* UART protocol for interfacing the GPS Sensor
+* Understanding and enabling communication through the MQTT Protocol
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
@@ -38,11 +39,24 @@ ApplicationX code will be hosted in in a repository at [TBD]
 We request X additional repositories for application Y and Z.
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+Tasks for Dhiraj Bennadi:
+
+* Yocto Build on target system
+* Wifi Configuration on Yocto
+* Client-Server Application Development
+* MQTT Protocol Library Integration
+
+Tasks for Kevin Tom:
+
+* Buildroot Build on Target System
+* Wifi Configuration on Buildroot
+* Interfacing GPS sensor through UART
+* Utility Development on Client Side for Reception of Sensor Data
+
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+* Dhiraj Bennadi (Embedded Software Developer)
+* Kevin Tom (Embedded Hardware and Systems Engineer - The best in business)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.

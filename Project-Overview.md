@@ -36,8 +36,11 @@ I plan to utilize the information on [Raspberry Pi Setup Guide](https://github.c
 
 # Source Code Organization
 [Yocto Repository](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi)
+
 [Buildroot Repository] -> Add Kevin's Final Project Repository Link
+
 [Source Code] -> Add Dhiraj's New Repo Link
+
 [Project Resources](https://github.com/dhirajbennadi/ECEN5713-FinalProjectResources)
 
 # Group Overview

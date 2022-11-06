@@ -4,6 +4,10 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
+## System Block Diagram
+
+![System Block Diagram](https://github.com/dhirajbennadi/ECEN5713-FinalProjectResources/blob/main/ReportImages/SystemBlockDiagram.jpg)
+
 
 # Target Build System
 The target build system is Buildroot on the Server Side and Yocto on the client side. Based on the integration support of the open source projects / tools available the build system will be implemented
@@ -60,3 +64,5 @@ Tasks for Kevin Tom:
 * Kevin Tom (Embedded Hardware and Systems Engineer - The best in business)
 
 # Schedule Page
+
+[Project Schedule](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/wiki/Project-Schedule)

@@ -1,7 +1,16 @@
 # Overview
 ## Motivation
+The wide acceptance of Internet of Things (IoT) devices has given rise to various new markets and potential for creating consumer products in every industry. Due to the massive acceptance, connecting sensors to the cloud and receiving the sensor information on client devices has become the new definition of IoT devices. Quite recently connecting Non-IoT devices has also gained massive attention. The development of such an ecosystem has tremendous potential for developers to create software around enabling the cloud communication. The purpose of this project is to create a system for capturing data from a sensor over UART Protcol and sending the data to the client over cloud. This data transfer is enabled through MQTT utilizing a publish and subscribe mechanism. The projects also establishes communication of client-server through sockets in a local network.
 
 ## Project Goals
+The goals for the project are listed below:
+
+* Building a custom Buildroot Image for Raspberry Pi
+* Building a custom Yocto Image for Raspberry Pi
+* Develop a client-server application for sensor data transfer
+* Interface GPS Sensor through UART Protocol
+* Develop application on client side for display of sensor data
+* Implement the MQTT Protocol for data transfer over cloud
 
 ## System Block Diagram
 

@@ -36,6 +36,7 @@ I plan to utilize the information on [Raspberry Pi Setup Guide](https://github.c
 
 # Source Code Organization
 [Yocto Repository](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi)
+[Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-kevintom98)
 
 [Buildroot Repository] -> Add Kevin's Final Project Repository Link
 

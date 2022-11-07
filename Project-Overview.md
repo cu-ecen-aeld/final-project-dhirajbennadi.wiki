@@ -71,7 +71,7 @@ Tasks for Kevin Tom:
 ## Team project members:
 
 * Dhiraj Bennadi (Embedded Software Developer)
-* Kevin Tom (Embedded Hardware and Systems Engineer - The best in business)
+* Kevin Tom (Embedded Hardware and Systems Engineer)
 
 # Schedule Page
 

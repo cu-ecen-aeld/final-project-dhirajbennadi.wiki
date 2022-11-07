@@ -1,15 +1,15 @@
 ## Project Schedule
 This is our project schedule for upcoming sprints.    
-
+DoD(Definition of Done) is defined in the issue link.
 ### The icons represent the following:  
 
-❌ Not started (Issue created but not started to solve)  
+❌ Not started (Issue created but not started to solve - DoD defined)  
 
-✔️ Complete (Issue will be closed with conclusion)  
+✔️ Complete (Issue will be closed with conclusion - Achieved what is mentioned in DoD)  
 
 ➕ In Progress (Working on issue)  
 
-🔴 Blocked (Facing blockage in implementation)  
+🔴 Blocked (Facing blockage in implementation -Blockage in achieving DoD)  
 
 | Target milestone                                 |   Sprint    | Status  | Owner     | Issue Link  |
 | ------------------------------------------------ | ----------  |  ------ | ----------| ----------- |

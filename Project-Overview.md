@@ -41,7 +41,8 @@ The following topics will be new content with respect to the course:
 * Understanding and enabling communication through the MQTT Protocol
 
 # Shared Material
-I plan to utilize the information on [Raspberry Pi Setup Guide](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) from course repository for building the Yocto Image for Raspberry Pi
+We plan to utilize the information on [Raspberry Pi Setup Guide](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) from course repository for building the Yocto Image for Raspberry Pi.
+We will also be using [Raspberry Pi Buildroot Guide](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki) from the course support buildroot directory to build buildroot image.  
 
 # Source Code Organization
 [Yocto Repository](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi)

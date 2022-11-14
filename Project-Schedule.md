@@ -17,7 +17,7 @@ DoD(Definition of Done) is defined in the issue link.
 | Creating Yocto Image for RPi                     |   Sprint -1 | ✔️      |   Dhiraj  |  [Yocto RPi](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/2)    |
 | Interfacing UART Sensor                          |   Sprint -2 | ➕      |   Kevin   |  [UART Interfacing](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/3)    |
 | Adding Support for MQTT Library on Rpi (Yocto)   |   Sprint -2 | ➕      |   Dhiraj  |  [MQTT Support (Yocto)](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/4) |
-| Adding Support for MQTT Library on Rpi (Buildroot)|   Sprint -2 | ➕      |   Dhiraj  |  [MQTT Support (Buildroot)](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/5) |
+| Adding Support for MQTT Library on Rpi (Buildroot)|  Sprint -2 | ➕      |  Kevin    |  [MQTT Support (Buildroot)](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/5) |
 
 
 

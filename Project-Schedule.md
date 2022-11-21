@@ -15,9 +15,9 @@ DoD(Definition of Done) is defined in the issue link.
 | ------------------------------------------------ | ----------  |  ------ | ----------| ----------- |
 | Creating Buildroot Image for RPi                 |   Sprint -1 | ✔️      |   Kevin   |  [Buildroot RPi](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/1)    |
 | Creating Yocto Image for RPi                     |   Sprint -1 | ✔️      |   Dhiraj  |  [Yocto RPi](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/2)    |
-| Interfacing UART Sensor                          |   Sprint -2 | ➕      |   Kevin   |  [UART Interfacing](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/3)    |
+| Interfacing UART Sensor                          |   Sprint -2 | ✔️     |   Kevin   |  [UART Interfacing](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/3)    |
 | Adding Support for MQTT Library on Rpi (Yocto)   |   Sprint -2 | ✔️      |   Dhiraj  |  [MQTT Support (Yocto)](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/4) |
-| Adding Support for MQTT Library on Rpi (Buildroot)|  Sprint -2 | ➕      |  Kevin    |  [MQTT Support (Buildroot)](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/5) |
+| Adding Support for MQTT Library on Rpi (Buildroot)|  Sprint -2 | ✔️      |  Kevin    |  [MQTT Support (Buildroot)](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/5) |
 | Application Code to connect to MQTT Broker on Yocto  |   Sprint -3 | ➕      |   Dhiraj  |  [Connect to MQTT Broker on Yocto](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/6) |
 | Application Code to connect to MQTT Broker on Buildroot  |   Sprint -3 | ➕      |   Kevin  |  [Connect to MQTT Broker on Buildroot](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/7) |
 

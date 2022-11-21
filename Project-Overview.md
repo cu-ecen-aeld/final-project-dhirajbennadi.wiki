@@ -45,7 +45,7 @@ We plan to utilize the information on [Raspberry Pi Setup Guide](https://github.
 We will also be using [Raspberry Pi Buildroot Guide](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki) from the course support buildroot directory to build buildroot image.  
 
 # Source Code Organization
-[Yocto Repository](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi)
+[Yocto Repository](https://github.com/dhirajbennadi/basicRpi3ImageYocto)
 
 [Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-kevintom98)
 

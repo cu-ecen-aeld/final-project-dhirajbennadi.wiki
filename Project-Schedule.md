@@ -19,8 +19,8 @@ DoD(Definition of Done) is defined in the issue link.
 | Adding Support for MQTT Library on Rpi (Yocto)   |   Sprint -2 | ✔️      |   Dhiraj  |  [MQTT Support (Yocto)](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/4) |
 | Adding Support for MQTT Library on Rpi (Buildroot)|  Sprint -2 | ✔️      |  Kevin    |  [MQTT Support (Buildroot)](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/5) |
 | Application Code to connect to MQTT Broker on Yocto  |   Sprint -3 | ✔️       |   Dhiraj  |  [Connect to MQTT Broker on Yocto](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/6) |
-| Application Code to connect to MQTT Broker on Buildroot  |   Sprint -3 | ➕      |   Kevin  |  [Connect to MQTT Broker on Buildroot](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/7) |
-| Application Code to send data through Client Server model  |   Sprint -3 + | ✔️       |   Dhiraj  |  [Client Server Communication](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/8) |
+| Application Code to connect to MQTT Broker on Buildroot  |   Sprint -3 | ✔️     |   Kevin  |  [Connect to MQTT Broker on Buildroot](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/7) |
+| Application Code to send data through Client Server model  |   Sprint -3  | ✔️       |   Dhiraj  |  [Client Server Communication](https://github.com/cu-ecen-aeld/final-project-dhirajbennadi/issues/8) |
 
 
 

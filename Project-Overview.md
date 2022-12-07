@@ -14,7 +14,7 @@ The goals for the project are listed below:
 
 ## System Block Diagram
 
-![System Block Diagram](https://github.com/dhirajbennadi/ECEN5713-FinalProjectResources/blob/main/ReportImages/SystemBlockDiagram.jpg)
+![System Block Diagram](https://github.com/dhirajbennadi/ECEN5713-FinalProjectResources/blob/main/ReportImages/SystemBlockDiagram2.jpg)
 
 
 # Target Build System

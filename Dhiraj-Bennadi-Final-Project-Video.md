@@ -1,6 +1,8 @@
 # Overview
 This page provides an overivew of Dhiraj Bennadi's contribution for AESD Final Project
 
+The project consists of 2 Raspberry Pi communicating GPS Sensor Data over cloud using MQTT Protocol. As part of this project, we had undertaken task to create bootable images for Rpi and I was responsible for creating the image for Rpi using the Yocto Build System. Additionally I worked on getting the necessary packages for enabling the communication of data over cloud.
+
 # Video Outline
 
 TODO : Link for video 

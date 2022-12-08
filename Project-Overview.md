@@ -61,7 +61,7 @@ Tasks for Dhiraj Bennadi:
 * Client-Server Application Development
 * MQTT Protocol Library Integration
 
-Tasks for Kevin Tom:
+Tasks for Kevin Tom: [Kevin-AESD Demo](https://www.youtube.com/watch?v=sjwLZFd43qA&ab_channel=KevinTom)
 
 * Buildroot Build on Target System
 * Wifi Configuration on Buildroot

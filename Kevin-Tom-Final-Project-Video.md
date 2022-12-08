@@ -6,7 +6,7 @@ I worked on interfacing the UART sensor with RPi and transfer data over cloud.
 
 # Video Outline
 
-TODO : Link for video 
+[Kevin-AESD Demo](https://youtu.be/sjwLZFd43qA)
 
 ## Challenges
 The following were main challenges that I faced during the course of this project 
